@@ -134,6 +134,15 @@ export const releases = [
     datePublished: "2026-11-27",
     genre: "Alternative / Future Pop",
     artwork: "/images/forever-single.jpg",
+    // Press coverage: used in the page's structured data (schema.org) for search engines
+    press: [
+      {
+        outlet: "The Note",
+        headline: "Friday Favourites: The Best New Tracks of the Week 27/11/26",
+        url: "https://www.thenote.com.au/news/friday-favourites-the-best-new-tracks-of-the-week-27-11-26",
+        datePublished: "2026-11-27",
+      },
+    ],
     lore: `Forever is the first single from Disco Volante, the second album from Adelaide's Empire Eyes. Driven by a pulsing synthesiser, it's a song about letting go and becoming comfortable with things falling away. It came together in one night. "Away from the noise of the city, I found myself in one of those creative flows, where things went quiet around me and I felt like I was just riding the wave," says Matthew Quaglia.\n\n"Forever is about letting go, about becoming comfortable with things falling away. While we were filming, an accidental delay on the screen echoed my performance back behind me, and that was the song right there: the present slipping into the past while you're still in it."`,
     platforms: [
       { name: "Spotify",       url: "https://open.spotify.com/track/14GXKz1eKEd81JmOIntvDB" },

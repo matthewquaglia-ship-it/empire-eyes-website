@@ -17,7 +17,10 @@ const jsonLd = {
   genre: ["Alternative", "Future Pop"],
   image: "https://www.empire-eyes.com/images/og-image.jpg",
   url: "https://www.empire-eyes.com",
+  foundingLocation: { "@type": "Place", name: "Adelaide, South Australia, Australia" },
+  member: { "@type": "Person", name: "Matthew Quaglia", roleName: "Writer, producer, mixing and mastering engineer" },
   sameAs: [
+    "https://music.youtube.com/channel/UCsqBvJcVsGXQg0yzxqJAZZA",
     "https://open.spotify.com/artist/6fvpctR3TvJWAnRI0Q8wWe",
     "https://music.apple.com/us/artist/empire-eyes/1672824701",
     "https://www.instagram.com/empire.eyes/",
@@ -33,6 +36,7 @@ const jsonLd = {
   album: releases.map((r) => ({
     "@type": "MusicAlbum",
     name: r.title,
+    url: `https://www.empire-eyes.com/releases/${slugify(r.title)}/`,
     ...(r.datePublished ? { datePublished: r.datePublished } : {}),
     ...("tracks" in r ? { numTracks: r.tracks } : {}),
   })),

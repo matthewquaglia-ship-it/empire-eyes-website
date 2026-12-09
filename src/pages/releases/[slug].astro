@@ -18,12 +18,56 @@ const { release: r } = Astro.props;
 const metaDesc = "lore" in r
   ? (r.lore as string).replace(/\\n/g, " ").slice(0, 155) + "…"
   : `${r.title} by Empire Eyes. ${r.type} · ${r.year} · ${r.genre}.`;
+
+// Structured data (schema.org) so search engines understand the release
+const site = "https://www.empire-eyes.com";
+const pageUrl = `${site}/releases/${slugify(r.title)}/`;
+const absolute = (u: string) => (u.startsWith("/") ? site + u : u);
+const platformUrls = (r.platforms as readonly { name: string; url: string }[]).map((p) => p.url);
+const press = ("press" in r ? r.press : []) as readonly { outlet: string; headline: string; url: string; datePublished: string }[];
+const artistRef = { "@type": "MusicGroup", name: "Empire Eyes", url: site + "/" };
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": r.type === "Album" ? "MusicAlbum" : "MusicRecording",
+  name: r.title,
+  url: pageUrl,
+  byArtist: artistRef,
+  genre: r.genre.split(" / "),
+  image: absolute(r.artwork),
+  description: metaDesc,
+  ...("datePublished" in r ? { datePublished: r.datePublished } : {}),
+  ...(r.type === "Album" ? { albumProductionType: "https://schema.org/StudioAlbum", albumReleaseType: "https://schema.org/AlbumRelease" } : {}),
+  ...("tracklist" in r
+    ? {
+        numTracks: (r.tracklist as readonly string[]).length,
+        track: (r.tracklist as readonly string[]).map((t, i) => ({
+          "@type": "MusicRecording",
+          position: i + 1,
+          name: t,
+          byArtist: artistRef,
+        })),
+      }
+    : {}),
+  ...(platformUrls.length ? { sameAs: platformUrls } : {}),
+  ...(press.length
+    ? {
+        subjectOf: press.map((a) => ({
+          "@type": "NewsArticle",
+          headline: a.headline,
+          url: a.url,
+          datePublished: a.datePublished,
+          publisher: { "@type": "Organization", name: a.outlet },
+        })),
+      }
+    : {}),
+};
 ---
 
 <Layout
   title={`${r.title} — Empire Eyes`}
   description={metaDesc}
 >
+  <script slot="structured-data" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <main class="content rp-main">
 
     <!-- Back -->
