@@ -31,12 +31,10 @@ export const socialLinks = [
 
 export const videos = [
   {
-    // No YouTube id yet: the still opens the Forever viewer instead of linking out.
-    // When the video is up, set id to its YouTube id (and drop thumb to use YouTube's).
     id: "YJ-j4XXeEMc",
     title: "Forever",
     label: "Music Video",
-    year: "Coming soon",
+    year: 2026,
     thumb: "/images/forever-frame.jpg",
     sat: "MEDIASAT",
     // READ write-up (paragraphs split on a blank line), shown above the viewer
