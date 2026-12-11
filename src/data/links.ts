@@ -92,7 +92,7 @@ export const releases = [
     type: "Single",
     year: 2023,
     datePublished: "2023-03-24",
-    genre: "Alternative / Future Pop",
+    genre: "Alternative / Art Pop",
     artwork: "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7d426ba878feddd1ebf844e",
     lore: `Since 2017, I have been working on developing a sonic language that would allow me to construct a sonic landscape for myself and the listener. It takes much patience to define yourself artistically and to truly move away from what's being done, and into trusting something from within — but it's a journey worth taking to reach the gold.\n\nThe first release In Time came from a period where I was almost driven to create manically. All I remember was being in the studio. I don't remember what I did in there, or what I was doing when I wasn't in there — but the skeleton of this track was created, and over the ensuing year I completed the song, mixed it and had it mastered, and finally released it in March 2023.\n\nThis is my first release, with much more to come. I hope that anyone who comes along for the ride is aware of my gratitude and love for being part of my timeless world.\n\nPeace and Love — empire eyes xx`,
     platforms: [
@@ -110,7 +110,7 @@ export const releases = [
     type: "Album",
     year: 2024,
     datePublished: "2024-11-22",
-    genre: "Alternative / Future Pop",
+    genre: "Alternative / Art Pop",
     tracks: 8,
     tracklist: ["Intro", "Set Me Free", "Save The World", "Even When", "TILT", "In Time", "Modues", "Satori"],
     artwork: "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0224aef36d2462017b385c2c0a",
@@ -130,7 +130,7 @@ export const releases = [
     type: "Single",
     year: 2026,
     datePublished: "2026-11-27",
-    genre: "Alternative / Future Pop",
+    genre: "Alternative / Art Pop",
     artwork: "/images/forever-single.jpg",
     // Press coverage: used in the page's structured data (schema.org) for search engines
     press: [
@@ -156,7 +156,7 @@ export const releases = [
     title: "Disco Volante",
     type: "Album",
     year: 2026,
-    genre: "Alternative / Future Pop",
+    genre: "Alternative / Art Pop",
     artwork: "/images/disco-volante.jpg",
     // READ write-up (paragraphs split on a blank line)
     lore: `Disco Volante explores the journey of rediscovery after the fall. The world around us has shown its cards, and all that's left is to look up, in hope that there's something bigger to guide the way forward. The ultimate consolation is a connection that wants to be built on the rubble of what doesn't stand on its own.\n\nAnd as we walk this road, the floor feels thin. A new way to see it all arrives in puzzles and pieces, when we choose to listen into the silence instead of bowing to the loudest thing in the room. We become extraterrestrial to our own experience, until we let go of the idea of forever, learning instead that not knowing may take me there, beyond the smallness of space time.\n\nSomething moves at the threshold between what we know and what we can't yet hold. Not inside the walls and not beyond them — it appears at the membrane and then is gone. It isn't trying to land or be classified. Strange to those who live entirely inside the walls, but not threatening. Just genuinely unclassifiable.\n\nWhen I think it's me, I kiss myself, and something bigger rolls its eyes, because everything's divided by me.\n\nThe saucer doesn't explain itself. Disco Volante means flying saucer — a disc that skims surfaces rather than being rooted in them. Not a creature of depth or of height, but of the between. The horizontal threshold. The membrane itself, given form and motion. Until we land again, I guess that's what we'll be.`,

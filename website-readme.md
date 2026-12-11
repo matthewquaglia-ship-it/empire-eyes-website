@@ -70,7 +70,7 @@ Append an object to the `releases` array. The hero, releases section, and Listen
   type: "Single",              // Single | Album | EP
   year: 2025,
   datePublished: "2025-06-01", // Full date for SEO structured data
-  genre: "Alternative / Future Pop",
+  genre: "Alternative / Art Pop",
   artwork: "https://...",      // Spotify CDN image URL or /images/filename.jpg
   lore: "Optional lore text.", // Omit if no lore yet. Use \n\n for paragraphs.
   platforms: [
